@@ -4,6 +4,15 @@
 <link>https://hardpress.dev/</link>
 <description>Code, training, and projects in the open.</description>
 <item>
+<title>Prompt Injection: Why AI Agents Can Be Tricked</title>
+<link>https://hardpress.dev/blog/prompt-injection-and-agent-security.html</link>
+<guid>https://hardpress.dev/blog/prompt-injection-and-agent-security.html</guid>
+<pubDate>Tue, 24 Nov 2026 12:00:00 GMT</pubDate>
+<category>security</category>
+<category>agents</category>
+<description>Why AI assistants can be fooled by hidden instructions, why experts say it may never be fully fixed, and how to limit the damage.</description>
+</item>
+<item>
 <title>AI Agents That Actually Work</title>
 <link>https://hardpress.dev/blog/agents-that-work.html</link>
 <guid>https://hardpress.dev/blog/agents-that-work.html</guid>
@@ -11,6 +20,15 @@
 <category>ai</category>
 <category>agents</category>
 <description>What an AI agent is, when you need one, and the habits that separate useful agents from expensive experiments.</description>
+</item>
+<item>
+<title>AI and Cybersecurity: What Everyday Users Need to Know</title>
+<link>https://hardpress.dev/blog/ai-cybersecurity-basics.html</link>
+<guid>https://hardpress.dev/blog/ai-cybersecurity-basics.html</guid>
+<pubDate>Tue, 27 Oct 2026 12:00:00 GMT</pubDate>
+<category>security</category>
+<category>ai</category>
+<description>A plain-English guide to the real cyber risks of everyday AI use, with practical habits drawn from government and local guidance.</description>
 </item>
 <item>
 <title>Skills: How Assistants Learn Your Way of Working</title>
@@ -22,6 +40,16 @@
 <description>Skills are instruction folders that help AI assistants do specialist tasks well. Here is how they work, in plain English.</description>
 </item>
 <item>
+<title>The Context Window: Your AI’s Working Memory</title>
+<link>https://hardpress.dev/blog/context-window-explained.html</link>
+<guid>https://hardpress.dev/blog/context-window-explained.html</guid>
+<pubDate>Tue, 06 Oct 2026 12:00:00 GMT</pubDate>
+<category>ai</category>
+<category>llms</category>
+<category>context</category>
+<description>A context window is an AI’s working memory. Here is what fills it, what happens when it runs out, and why bigger isn’t always better.</description>
+</item>
+<item>
 <title>Mapping Your Connections: APIs, SDKs and Flat Files</title>
 <link>https://hardpress.dev/blog/mapping-connections-apis-sdks-flat-files.html</link>
 <guid>https://hardpress.dev/blog/mapping-connections-apis-sdks-flat-files.html</guid>
@@ -29,6 +57,16 @@
 <category>data</category>
 <category>integration</category>
 <description>Three ways computer systems share information, explained without jargon, plus a simple way to map them.</description>
+</item>
+<item>
+<title>Tokens: How AI Reads Your Words (and Bills You for Them)</title>
+<link>https://hardpress.dev/blog/how-tokens-work.html</link>
+<guid>https://hardpress.dev/blog/how-tokens-work.html</guid>
+<pubDate>Tue, 08 Sep 2026 12:00:00 GMT</pubDate>
+<category>ai</category>
+<category>llms</category>
+<category>tokens</category>
+<description>Tokens are the chunks of text an AI actually reads. Learn what they are, why they drive cost and limits, and how to estimate them.</description>
 </item>
 <item>
 <title>Wireframes for Data Analysis: Sketch It Before You Build It</title>
