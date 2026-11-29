@@ -4,7 +4,7 @@ Static site for GitHub Pages. No build step.
 
 ## Files
 - `index.html` home page (projects, trainings, blog)
-- `style.css` all styling; colors are variables at the top (white, logo blue `#1e88db`, logo yellow `#fdb10a`, darker blue links, near-black text) and under `[data-theme="dark"]`
+- `style.css` all styling; colors are variables at the top (white background, neon cyan `#42e0de` highlights, near-black text) and under `[data-theme="dark"]`
 - `site.js` dark mode toggle, code block copy buttons, share buttons
 - `blog/*.html` blog posts
 - `feed.xml` RSS; add an `<item>` for each post
