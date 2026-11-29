@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tokens: How AI Reads Your Words (and Bills You for Them) | hardpress.dev</title>
+<meta name="description" content="Tokens are the chunks of text an AI actually reads. Learn what they are, why they drive cost and limits, and how to estimate them.">
+<link rel="canonical" href="https://hardpress.dev/blog/how-tokens-work.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+
+<!-- Icons -->
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-09-08">
+<meta property="article:tag" content="ai">
+<meta property="article:tag" content="llms">
+<meta property="article:tag" content="tokens">
+<meta property="og:site_name" content="hardpress.dev">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Tokens: How AI Reads Your Words (and Bills You for Them) | hardpress.dev">
+<meta property="og:description" content="Tokens are the chunks of text an AI actually reads. Learn what they are, why they drive cost and limits, and how to estimate them.">
+<meta property="og:url" content="https://hardpress.dev/blog/how-tokens-work.html">
+<meta property="og:image" content="https://hardpress.dev/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="hardpress.dev logo with the tagline: Code, trainings, and projects, published in the open.">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tokens: How AI Reads Your Words (and Bills You for Them) | hardpress.dev">
+<meta name="twitter:description" content="Tokens are the chunks of text an AI actually reads. Learn what they are, why they drive cost and limits, and how to estimate them.">
+<meta name="twitter:image" content="https://hardpress.dev/images/og-image.png">
+<meta name="twitter:image:alt" content="hardpress.dev logo with the tagline: Code, trainings, and projects, published in the open.">
+
+<!-- Feed + fonts + styles -->
+<link rel="alternate" type="application/rss+xml" title="hardpress.dev" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Tokens: How AI Reads Your Words (and Bills You for Them)",
+  "description": "Tokens are the chunks of text an AI actually reads. Learn what they are, why they drive cost and limits, and how to estimate them.",
+  "datePublished": "2026-09-08",
+  "keywords": "ai, llms, tokens",
+  "mainEntityOfPage": "https://hardpress.dev/blog/how-tokens-work.html",
+  "image": "https://hardpress.dev/images/og-image.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "hardpress.dev",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://hardpress.dev/images/icon-512.png"
+    }
+  }
+}
+</script>
+</head>
+<body><header><div class="wrap"><a class="brand" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#1e88db"/><g fill="none" stroke="#fdb10a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><polyline points="29,37 16,50 29,63"/><line x1="61" y1="22" x2="39" y2="78"/><polyline points="71,37 84,50 71,63"/></g></svg> hardpress</a><nav aria-label="Main"><a href="/#projects">Projects</a><a href="/#trainings">Trainings</a><a href="/#blog">Blog</a><button class="btn btn-sm theme-toggle" type="button">Dark</button></nav></div></header>
+<main class="wrap"><article>
+<h1>Tokens: How AI Reads Your Words (and Bills You for Them)</h1>
+<p class="meta">Sep 8, 2026</p>
+<p>When you type a message to an AI assistant, it doesn’t read letters or whole words the way you do. It reads <strong>tokens</strong>: small chunks of text. Understanding tokens explains a surprising amount about how AI tools behave, what they cost, and why they sometimes get simple things wrong.</p>
+<h2>What is a token?</h2>
+<p>A token can be a whole word, a piece of a word, a punctuation mark, or even a space. Common words are usually one token. Rare or long words get split into pieces. Here is an illustration; the real splits differ from model to model.</p>
+<pre><code>Text:    Unbelievably, tokens are tricky!
+Tokens:  Un | believ | ably | , | tokens | are | tricky | !</code></pre>
+<h2>Rules of thumb</h2>
+<p>OpenAI’s help center gives some handy English estimates: one token is about four characters, or roughly three-quarters of a word, so 100 tokens is about 75 words. IBM uses a similar rule in the other direction, around 1.5 tokens per word. Treat these as ballparks, since every model splits text a little differently.</p>
+<h2>Why does the AI use tokens?</h2>
+<p>Computers work with numbers, so each token is swapped for a number before the model sees it. The model then predicts the most likely next token, adds it, and repeats, which is how a reply gets written one small piece at a time. The video below walks through that idea beautifully.</p>
+<h2>Why tokens matter to you</h2>
+<p><strong>Cost.</strong> AI services that charge by usage count tokens in what you send and what comes back. Some also give a discount on repeated, cached text.<br>
+<strong>Speed.</strong> Longer answers take longer because they are produced token by token.<br>
+<strong>Limits.</strong> Every model can only handle so many tokens at once. That limit is called the context window, which we cover in <a href="/blog/context-window-explained.html">its own post</a>.<br>
+<strong>Language.</strong> Code and many non-English languages often take more tokens for the same meaning, so they cost more and fit less.</p>
+<h2>Why AI trips on spelling and counting</h2>
+<p>Because the model sees chunks rather than letters, questions like “how many r’s are in strawberry?” can be oddly hard. Tokenization is behind many of these quirks, which is why a famous engineer’s two-hour lecture on the topic is so popular with developers.</p>
+<h2>A quick estimator</h2>
+<pre><code>tokens ~ words / 0.75
+cost   ~ (input tokens x input price) + (output tokens x output price)
+
+Example: a 1,500-word report ~ 2,000 tokens going in.</code></pre>
+<p>To reduce usage, be concise, send only the parts of a document that matter, and start a fresh chat for a new topic.</p>
+<div class="video"><iframe width="100%" height="100%" src="https://www.youtube-nocookie.com/embed/LPZh9BOjkQs" title="Large Language Models explained briefly (3Blue1Brown)" loading="lazy" allowfullscreen></iframe></div>
+<h2>Further reading</h2>
+<ul><li><a href="https://help.openai.com/en/articles/4936856" rel="noopener">What are tokens and how to count them?</a> (OpenAI Help Center): rules of thumb, input versus output tokens, pricing</li><li><a href="https://www.ibm.com/think/topics/context-window" rel="noopener">What is a context window?</a> (IBM): how tokens relate to a model’s memory</li><li><a href="https://www.youtube.com/watch?v=zduSFxRajkE" rel="noopener">Let’s build the GPT Tokenizer</a> (Andrej Karpathy on YouTube): a two-hour deep dive for the curious</li><li><a href="https://fast.ai/posts/2025-10-16-karpathy-tokenizers" rel="noopener">Let’s Build the GPT Tokenizer: a complete guide</a> (fast.ai): a written version of that lecture</li><li><a href="https://towardsdatascience.com/this-is-how-llms-break-down-the-language/" rel="noopener">This is how LLMs break down the language</a> (Towards Data Science): a visual walk-through of tokenization</li><li><a href="https://www.deeplearning.ai/short-courses/how-transformer-llms-work" rel="noopener">How Transformer LLMs Work</a> (DeepLearning.AI): a short course that starts with tokens</li></ul>
+<div class="share">
+<button class="btn" type="button" data-copy="link">Copy link</button>
+<button class="btn" type="button" data-copy="text">Copy post text</button>
+<span class="share-status" role="status" aria-live="polite"></span>
+</div>
+<p class="back"><a href="/#blog">Back to all posts</a></p>
+</article></main>
+<footer><div class="wrap"><span>© 2026 hardpress.dev</span><span class="foot-links"><a href="https://github.com/hardpress-dev/main" target="_blank" rel="noopener">GitHub</a><a href="/feed.xml">RSS</a></span></div></footer><script src="/site.js" defer></script></body></html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Context Window: Your AI’s Working Memory | hardpress.dev</title>
+<meta name="description" content="A context window is an AI’s working memory. Here is what fills it, what happens when it runs out, and why bigger isn’t always better.">
+<link rel="canonical" href="https://hardpress.dev/blog/context-window-explained.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#ffffff">
+
+<!-- Icons -->
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-10-06">
+<meta property="article:tag" content="ai">
+<meta property="article:tag" content="llms">
+<meta property="article:tag" content="context">
+<meta property="og:site_name" content="hardpress.dev">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="The Context Window: Your AI’s Working Memory | hardpress.dev">
+<meta property="og:description" content="A context window is an AI’s working memory. Here is what fills it, what happens when it runs out, and why bigger isn’t always better.">
+<meta property="og:url" content="https://hardpress.dev/blog/context-window-explained.html">
+<meta property="og:image" content="https://hardpress.dev/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="hardpress.dev logo with the tagline: Code, trainings, and projects, published in the open.">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Context Window: Your AI’s Working Memory | hardpress.dev">
+<meta name="twitter:description" content="A context window is an AI’s working memory. Here is what fills it, what happens when it runs out, and why bigger isn’t always better.">
+<meta name="twitter:image" content="https://hardpress.dev/images/og-image.png">
+<meta name="twitter:image:alt" content="hardpress.dev logo with the tagline: Code, trainings, and projects, published in the open.">
+
+<!-- Feed + fonts + styles -->
+<link rel="alternate" type="application/rss+xml" title="hardpress.dev" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<link rel="stylesheet" href="/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "The Context Window: Your AI’s Working Memory",
+  "description": "A context window is an AI’s working memory. Here is what fills it, what happens when it runs out, and why bigger isn’t always better.",
+  "datePublished": "2026-10-06",
+  "keywords": "ai, llms, context",
+  "mainEntityOfPage": "https://hardpress.dev/blog/context-window-explained.html",
+  "image": "https://hardpress.dev/images/og-image.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "hardpress.dev",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://hardpress.dev/images/icon-512.png"
+    }
+  }
+}
+</script>
+</head>
+<body><header><div class="wrap"><a class="brand" href="/"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#1e88db"/><g fill="none" stroke="#fdb10a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><polyline points="29,37 16,50 29,63"/><line x1="61" y1="22" x2="39" y2="78"/><polyline points="71,37 84,50 71,63"/></g></svg> hardpress</a><nav aria-label="Main"><a href="/#projects">Projects</a><a href="/#trainings">Trainings</a><a href="/#blog">Blog</a><button class="btn btn-sm theme-toggle" type="button">Dark</button></nav></div></header>
+<main class="wrap"><article>
+<h1>The Context Window: Your AI’s Working Memory</h1>
+<p class="meta">Oct 6, 2026</p>
+<p>Ever had a long chat with an AI and noticed it forgot something you said earlier? That is the <strong>context window</strong> at work. IBM describes it as the model’s working memory: the amount of text it can hold in view at one time while it writes a reply.</p>
+<h2>What goes in the window?</h2>
+<p>More than just your last message. The window holds the assistant’s hidden instructions, your whole conversation so far, any documents you attach, results from tools it has used, and space for its own answer. All of it is counted in <a href="/blog/how-tokens-work.html">tokens</a>, not pages or words.</p>
+<pre><code>[ hidden instructions ][ attached files ][ chat history ][ your question ][ room for reply ]
+|------------------------- one context window, e.g. 128,000 tokens -------------------------|</code></pre>
+<h2>How big are they?</h2>
+<p>Windows have grown fast. IBM Research notes that ChatGPT launched with a limit around 4,000 tokens, while 128,000 tokens (about a 250-page book) had become common, and some models now accept over a million. Bigger windows let you work with longer documents and longer conversations.</p>
+<h2>What happens when it fills up?</h2>
+<p>Depending on the app, older material may be dropped, summarised, or the tool may simply refuse more input. Either way, the AI can no longer “see” what fell out, so it can contradict itself or repeat questions.</p>
+<h2>Bigger isn’t always better</h2>
+<p>A larger window doesn’t mean the AI uses everything in it equally well. Chroma, a database company, tested 18 leading models and found their performance became less reliable as inputs grew longer, a problem it calls “context rot.” Snowflake draws a similar line between the <em>advertised</em> window and the <em>effective</em> one. Hacker News readers swapped plenty of real-world examples of long chats going off the rails.</p>
+<h2>Habits that help</h2>
+<p><strong>Start fresh</strong> when you change topics.<br>
+<strong>Be selective:</strong> paste the relevant section, not the whole archive.<br>
+<strong>Put key facts clearly</strong> and restate them if a chat gets long.<br>
+<strong>Ask for a summary</strong> and begin a new chat from it.<br>
+<strong>Load instructions only when needed.</strong> That is exactly the idea behind <a href="/blog/how-ai-skills-make-llms-smarter.html">skills</a>.</p>
+<h2>Why it matters for agents</h2>
+<p>AI agents fill their windows quickly, because instructions and every tool result take up space. IBM engineers have pointed out that a huge advertised window isn’t the same as a huge reliable one. Keeping an agent’s context lean is a big part of making it work.</p>
+<div class="video"><iframe width="100%" height="100%" src="https://www.youtube-nocookie.com/embed/wjZofJX0v4M" title="Transformers, the tech behind LLMs (3Blue1Brown)" loading="lazy" allowfullscreen></iframe></div>
+<h2>Further reading</h2>
+<ul><li><a href="https://www.ibm.com/think/topics/context-window" rel="noopener">What is a context window?</a> (IBM): working memory, tokens and trade-offs</li><li><a href="https://researcher.ibm.com/blog/larger-context-window" rel="noopener">What’s an LLM context window and why is it getting larger?</a> (IBM Research): how windows grew and how they are extended</li><li><a href="https://trychroma.com/research/context-rot" rel="noopener">Context Rot: how increasing input tokens impacts LLM performance</a> (Chroma Research): the 18-model study</li><li><a href="https://the-decoder.com/yet-another-study-finds-that-overloading-llms-with-information-leads-to-worse-results/" rel="noopener">Overloading LLMs with information leads to worse results</a> (The Decoder): news coverage of that study</li><li><a href="https://news.ycombinator.com/item?id=44564248" rel="noopener">Context Rot: discussion</a> (Hacker News): readers share their own experiences</li><li><a href="https://www.snowflake.com/en/artificial-intelligence/natural-language-processing/large-language-models/context-window/" rel="noopener">Context windows: how much context does an LLM really need?</a> (Snowflake): advertised versus effective context</li><li><a href="https://www.understandingai.org/p/context-rot-the-emerging-challenge" rel="noopener">Context rot: the emerging challenge that could hold back LLM progress</a> (Understanding AI): why long inputs get costly and distracting</li><li><a href="https://www.ibm.com/think/news/llms-corrupt-documents-does-agentic-ai-make-worse" rel="noopener">LLMs corrupt the documents they work on</a> (IBM Think): what long contexts mean for agents</li></ul>
+<div class="share">
+<button class="btn" type="button" data-copy="link">Copy link</button>
+<button class="btn" type="button" data-copy="text">Copy post text</button>
+<span class="share-status" role="status" aria-live="polite"></span>
+</div>
+<p class="back"><a href="/#blog">Back to all posts</a></p>
+</article></main>
+<footer><div class="wrap"><span>© 2026 hardpress.dev</span><span class="foot-links"><a href="https://github.com/hardpress-dev/main" target="_blank" rel="noopener">GitHub</a><a href="/feed.xml">RSS</a></span></div></footer><script src="/site.js" defer></script></body></html>
